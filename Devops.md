@@ -85,16 +85,34 @@ Interactive Application Security Testing (IAST)
 * Perfect for DevOps security testing
 Commercial: Contrast, Seeker, Hdiv
 
+The key to DevSecOps is continuous
+
+Continuous DevOps
+* Goals for DevOps are speed and constant feedback
+* Continuous Integration
+* Continuous Delivery 
+
 Continuous Integration/Continuous Deployment (CI/CD)
 CI: Continuous Integration
+- Check codes in several times a day
+- Lots of built-in automation
+- Leads to earlier and quicker detection of issues 
 - Automated developer check-in
 - After check-in, code is integrated
 - Automated tests completed next
+
+CD: Continuous Delivery
+- Follows Continuous Integration
+- Automated release process
+- Release time can be custom but automated 
+
 CD: Continuous Deployment
+- Next level CI/CD
 - Next steps after CI passes checks
 - Automated release to production
 - Usually goes together with CI
-- CD can also mean Continuous Delivery
+- Takes your process from weeks down to minutes
+
 
 CI/CD Advantages
 * Very fast
@@ -166,6 +184,7 @@ RESOURCE FOR DEVSECOPS
 1. DEVSECOPS CHECKLIST - GITHUB
 2. DESCEOPS REFERENCE DESIGN
 3. AWESOME-DEVSECOPS - GITHUB
+
 
 
 
